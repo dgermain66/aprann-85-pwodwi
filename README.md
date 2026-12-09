@@ -6,7 +6,7 @@ DGG Solutions, Saint-Marc, Haïti.
 ## Contenu
 - `index.html` — page de vente (créole)
 - `affiche.png` — affiche des trois volumes
-- `volim1.jpg`, `volim2.jpg` — couvertures des volumes 1 et 2
+- `volim1.jpg`, `volim2.jpg`, `volim3.jpg` — couvertures des volumes 1, 2 et 3
 - `TEXTES.md` — tous les textes de publication (Facebook, diaspora, WhatsApp, hashtags)
 
 ## Mise en ligne sur GitHub Pages
